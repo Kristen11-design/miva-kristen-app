@@ -170,7 +170,7 @@ nav .active{
 }
 /* INTRO VIDEO */
 .intro-video{
-  padding:60px;
+  padding:60px 20px;
   text-align:center;
 }
 
@@ -194,4 +194,69 @@ nav .active{
   top:0;
   left:0;
   border-radius:10px;
+} 
+
+@media (max-width: 768px) {
+
+  /* ===== NAV ===== */
+  .header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 0.9rem;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  /* ===== CONTACT ===== */
+  .contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  /* ===== PLANNER ===== */
+  .planner-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .planner-input input {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* ===== VIDEO ===== */
+  .intro-video {
+    padding: 30px 20px;
+  }
+
 }
