@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | NexiGen</title>
+  <link rel="stylesheet" href="project.page.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">NEXIGEN</div>
+
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.me.html">About</a>
+    <a href="project.page.html" class="active">Projects</a>
+    <a href="academic.planner.html">Planner</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="projects">
+
+  <h1>My Projects</h1>
+  <p class="subtitle">Real work. Real growth. Real results.</p>
+
+  <!-- FILTER BUTTONS -->
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="design">Html</button>
+    <button data-filter="web">Css</button>
+    <button data-filter="cyber">Java</button>
+  </div>
+
+  <!-- PROJECT GRID -->
+  <div class="projects-grid">
+
+    <div class="project-card" data-category="design">
+      <img src="image/html2.jpg">
+      <div class="card-info">
+        <h3>HTML practice</h3>
+        <p>Just some soft HTML to try and improve</p>
+        <button class="view-btn">View</button>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="design">
+      <img src="image/html3.jpg">
+      <div class="card-info">
+        <h3>HTML practice</h3>
+        <p>Just some soft HTML to try and improve</p>
+        <button class="view-btn">View</button>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web">
+      <img src="image/css2.jpg">
+      <div class="card-info">
+        <h3>CSS practice</h3>
+        <p>Still learning</p>
+        <button class="view-btn">View</button>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="cyber">
+      <img src="image/js1.jpg">
+      <div class="card-info">
+        <h3>Practice</h3>
+        <p>learing</p>
+        <button class="view-btn">View</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<script src="project.page.js"></script>
+</body>
+</html>

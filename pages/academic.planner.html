@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner | NexiGen</title>
+  <link rel="stylesheet" href="academic.planner.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">NEXIGEN</div>
+
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.me.html">About</a>
+    <a href="project.page.html">Projects</a>
+    <a href="academic.planner.html" class="active">Planner</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="planner">
+
+  <h1>Academic Planner</h1>
+  <p class="subtitle">Track your discipline daily.</p>
+
+  <!-- INPUT -->
+  <div class="planner-input">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <input type="text" id="taskInput" placeholder="What are you studying?">
+    <button onclick="addTask()">Add</button>
+  </div>
+
+  <!-- TASK LIST -->
+  <div class="task-list" id="taskList"></div>
+
+</section>
+
+<script src="academic.planner.js"></script>
+</body>
+</html>
